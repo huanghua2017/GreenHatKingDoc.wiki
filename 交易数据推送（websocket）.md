@@ -3,4 +3,8 @@
 
  - Channel：固定为TxLog
  - Currency：币种
- - From：
+ - From：转账发起人地址
+ - TO：转账接收人地址
+ - TxHash：交易哈希
+ - Value：数量
+ - 其他的不重要就不解释
